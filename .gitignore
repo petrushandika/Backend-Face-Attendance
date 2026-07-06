@@ -25,3 +25,6 @@ htmlcov/
 
 # Ruff
 .ruff_cache/
+
+# RSA keys — private key TIDAK BOLEH masuk repository
+*.pem

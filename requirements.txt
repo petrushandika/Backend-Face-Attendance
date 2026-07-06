@@ -26,8 +26,12 @@ cryptography==43.0.3
 # === HTTP Client ===
 httpx==0.28.1
 
+# === Multipart upload (enrollment /enroll) ===
+python-multipart==0.0.20
+
 # === Dev / Lint / Test ===
 ruff==0.9.10
 mypy==1.15.0
 pytest==8.3.5
 pytest-asyncio==0.25.3
+email-validator
